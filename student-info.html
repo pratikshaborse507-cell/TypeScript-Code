@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript Assignment 1 </title>
+    <script src="output/student-info1.js" defer></script>
+
+    <style>
+        form {
+            display: grid;
+            width: 357px;
+            gap: 12px;
+            grid-template-columns: repeat()1rf;
+            margin: 10px;
+        }
+
+        div {
+            gap: 10px;
+        }
+
+        input {
+            padding: 10px 10px;
+            width: 229px;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            background-color: rgb(251, 30, 30);
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 19px;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+        table {
+            border-collapse: collapse;
+            width: 28%;
+            margin: 7px 0;
+            /* margin-left: 285px; */
+            text-align: center;
+            margin-bottom: 26px;
+        }
+
+        th,
+        td {
+            padding: 11px;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Task 9: Basic DOM Handling</h3>
+
+    <form action="" id="form">
+
+        <div>
+            <label>Student ID</label>
+            <input type="number" id="studentID">
+        </div>
+
+        <div><label>Student Name</label>
+            <input type="text" id="studentName">
+        </div>
+
+        <div><label>Student Course</label>
+            <input type="text" id="studentCourse">
+        </div>
+
+        <div> <label>Marks</label>
+            <input type="number" id="marks">
+        </div>
+
+        <button type="button" onclick="addStudent()">Add Student</button>
+    </form>
+
+    <h4>Output =></h4>
+
+    <div id="innerBodyData"></div>
+
+</body>
+
+</html>

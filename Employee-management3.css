@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 10px;
+}
+hr{
+        margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.Box{
+   
+    background-color: #eae7ed;
+    padding: 17px;
+    width: 340px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+h4{
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.Box h5 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+#selectDep {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    margin-bottom: 10px;
+};
+
+
+
+
+
+
+form {
+     display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    width: 38%;
+    margin-bottom: 20px;
+}
+
+input {
+       padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+button {
+      padding: 10px 18px;
+    background: #110b27;
+    color: white;
+    border: none;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#searchBtn {
+    width: 250px;
+}
+
+table {
+      width: 47%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+      background: #101b32;
+    color: white;
+}
+
+td button {
+    background: rgb(146, 77, 189);
+}
+
+
+    
+/* Task 10: DOM Integration */
+.dom{
+       display: flex;
+    gap: 100px;
+    padding: 10px 34px;
+
+}
+.form1{
+display: grid;
+}

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game - TypeScript Assignment 2</title>
+    <script src="output/Tictac-ToeGame2.js" defer></script>
+
+    <style>
+        .boxA {
+            width: 100%;
+            max-width: 507px;
+            min-height: 692px;
+            padding: 20px;
+            margin: 30px auto;
+            background-color: #2e2e66;
+            border-radius: 18px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .msg-container {
+            display: flex;
+            gap: 26px;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #fff;
+            margin-bottom: 7px;
+            width: 527px;
+        }
+
+        #msg {
+            font-size: 18px;
+            color: #fff;
+            margin-bottom: 10px;
+
+        }
+
+        .hide {
+            display: none;
+        }
+
+        #new-btn {
+            border: none;
+            color: #fff;
+            background-color: #2b5df7;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+
+        #new-btn:hover {
+            background-color: aqua;
+            color: #2e2e66;
+        }
+
+        .turn {
+            display: flex;
+            gap: 114px;
+            margin-bottom: -15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .cross {
+            color: #65c7c5;
+            font-size: 50px;
+        }
+
+        .circle {
+            color: #e9b943;
+            font-size: 50px;
+        }
+
+        button img {
+            width: 22px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            background-color: #2e2e66;
+            border: none;
+            border-radius: 0px;
+        }
+
+        .turnX {
+            background: #2e2e66;
+            color: #fff;
+            padding: 7px;
+            border-radius: 5px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            height: 70vh;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .game {
+            height: 60vmin;
+            width: 60vmin;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 9px;
+        }
+
+        .box {
+            height: 18vmin;
+            width: 18vmin;
+            border-radius: 7px;
+            border: none;
+            box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+            font-size: 60px;
+            color: #87C99E;
+            ;
+            background-color: #2a3b52;
+        }
+
+        button {
+            padding: 10px;
+            background-color: #2e2e66;
+            border: none
+        }
+
+
+        .board {
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            display: flex;
+            gap: 22px;
+        }
+
+        .board div {
+            border: none;
+            width: 115px;
+            border-radius: 8px;
+            height: 54px;
+
+        }
+
+        .board div h4 {
+            margin-top: 5px;
+            margin-bottom: 8px;
+
+        }
+
+        .box1 {
+            background-color: #54d2d8;
+            color: black;
+        }
+
+        .box2 {
+            background-color: #8b878b;
+            color: black;
+        }
+
+        .box3 {
+            background-color: yellow;
+            color: black;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="boxA">
+        <div class="msg-container hide">
+            <p id="msg">Winner</p>
+            <button id="new-btn">New Game</button>
+        </div>
+
+        <div class="turn">
+            <div class="icon">
+                <span class="cross">×</span>
+                <span class="circle">○</span>
+            </div>
+            <div class="turnX">X TURN</div>
+            <button id="resetBtn"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJYcmk7aLseuYY_HLB_iH2_J8_wGH3V0JviE_NSQJk9Q&s=10"
+                    alt="Refresh"></button>
+        </div>
+
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+
+        <div class="board">
+            <div class="box1">
+                <h4>X (YOU)</h4>
+                <p id="Xyou">0</p>
+            </div>
+            <div class="box2">
+                <h4>TIES</h4>
+                <p id="ties">0</p>
+            </div>
+            <div class="box3">
+                <h4>O (CPU)</h4>
+                <p id="Ocpu">0</p>
+            </div>
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>

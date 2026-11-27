@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 11: Employee Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .main {
+            margin: 18px auto;
+            justify-items: center;
+            width: 945px;
+            background-color: #ede9f2;
+            padding: 15px;
+        }
+
+        .left-right {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 656px;
+            text-align: center;
+            padding: 3px;
+            margin-top: 10px;
+            margin-bottom: 10px
+        }
+
+        .left-right div p {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1c677d;
+        }
+
+        .left-right div span {
+            font-size: 16px;
+            color: gray;
+        }
+
+        table {
+                width: 100%;
+    text-decoration: none;
+        }
+
+      th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+      background: #101b32;
+    color: white;
+}
+    </style>
+
+</head>
+
+<body>
+    <div class="main">
+        <div style="width: 96%;">
+            <h3>Employee Report</h3>
+            <div class="left-right">
+                <div>
+                    <p id="empTolal">0</p>
+                    <span>Tolat Employee</span>
+                </div>
+                <div>
+                    <p id="aunalSlary">0</p>
+                    <span>Total Annual Salary</span>
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Name</th>
+                        <th>Monthy Salary</th>
+                        <th>Annual Salary</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody id="empReportBoby"></tbody>
+            </table>
+
+        </div>
+    </div>
+
+
+    <script src="output\empreport11.js"></script>
+    <script src="method.js"></script>
+</body>
+
+</html>

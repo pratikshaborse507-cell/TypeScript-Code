@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript Assignment 3 – Employee Management</title>
+    <link rel="stylesheet" href="Employee-management3.css">
+</head>
+
+<body>
+    <h2>TypeScript Assignment 2 – Employee Management</h2>
+
+    <h4>Task 2: Department Management</h4>
+    <div class="Box">
+        <h5>Select Department </h5>
+        <select id="selectDep">
+            <option value="all select department">Department</option>
+            <option value="IT">IT</option>
+            <option value="HR">HR</option>
+            <option value="Finace">Finace</option>
+            <option value="Seles">Seles</option>
+            <option value="Markerting">Markerting</option>
+        </select>
+        <div id="printDep"></div>
+    </div>
+    <hr>
+
+    <div>
+        <h4>Task 4: Employee Class</h4>
+
+        <form action="">
+
+            <input type="number" id="empId" placeholder="ID">
+            <input type="text" id="empName" placeholder="Name">
+            <input type="email" id="empEmail" placeholder="Email">
+            <input type="text" id="empDept" placeholder="Department">
+
+            <button type="button" id="addBtn">Add Employee</button>
+        </form>
+        <input id="searchEmp" type="text" placeholder="Search Employee">
+        <p id="result"></p>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="employeebody"></tbody>
+        </table>
+
+
+    </div>
+
+    <hr>
+    <h4>Task 6: Static Property</h4>
+    <button onclick="addCount()">Add Count</button>
+    <p id="totalEmp"> </p>
+
+    <hr>
+
+    <div>
+        <h4>Task 9: Employee Search</h4>
+        <input type="text" id="searchEmpA" placeholder="Search Employee">
+        <div id="displyEmp"></div>
+    </div>
+
+    <hr>
+    <h4>Task 10: DOM Integration</h4>
+    <div class="dom">
+
+
+
+
+        <form action="" class="form1">
+            <div>
+                ID : <input type="number" id="inputID" placeholder="Enter Your ID">
+            </div>
+            <div>
+                Name : <input type="text" id="inputname" placeholder="Enter Your Name">
+            </div>
+            <div>
+                Email : <input type="email" id="inputemail" placeholder="Enter Your Email">
+            </div>
+            <div>
+                Department : <input type="text" id="inputname" placeholder="Enter Your Department">
+            </div>
+            <div>
+                salary : <input type="number" id="inputsalary" placeholder="Enter Your Salary">
+            </div>
+            <button id="AddBtn">Employee Add</button>
+        </form>
+        <div>
+            <div>Search : <input type="text" id="searchInput" placeholder="Search"></div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="employeeBodydata"></tbody>
+            </table>
+
+            <div>Tolal Employee : <p id="employeTotal">0</p></div>
+        </div>
+       
+    </div>
+
+    <hr>
+
+
+    <script src="output/Employee-management3.js"></script>
+</body>
+
+</html>
